@@ -196,7 +196,7 @@ dependencyManagement {
     // Keep handlebars-helpers at WireMock's version: newer helpers moved packages.
     dependency 'com.github.jknack:handlebars:4.6.1'
     dependency 'org.apache.httpcomponents.core5:httpcore5:5.4.4'
-    dependency 'org.apache.httpcomponents.core5:httpcore5-h2:5.4.4'
+    dependency 'org.apache.httpcomponents.core5:httpcore5-h2:5.5.1'
   }
 }
 
